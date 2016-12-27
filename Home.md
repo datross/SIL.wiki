@@ -1,3 +1,3 @@
-Welcome to the SIL wiki!
+! Welcome to the SIL wiki!
 
-*[JSON syntax]
+* [JSON syntax]
