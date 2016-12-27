@@ -1,6 +1,6 @@
 * Int_node : `"int" : 3`
-* Float_node : `"float" : 3`
-* String_node : `"string" : 3`
+* Float_node : `"float" : 3.14`
+* String_node : `"string" : "blub"`
 * Read_node : `"read" : "x"`
 * Allocate_node : ``"allocate" : {
   "name" : "x", 
