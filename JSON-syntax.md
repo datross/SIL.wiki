@@ -23,3 +23,4 @@
 "type" : "int", 
 "parameters" : [{"param" :"x1", "type" : "float"},{"param":"x2", "type":"string"}]
 "statement" : {"return" : {"int" : 3}}`
+* Full program : `[{"function" :"blub", ...}, {"function" : "main", ...}]
