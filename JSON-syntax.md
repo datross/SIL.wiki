@@ -18,9 +18,9 @@
 
 ## Functions
 * Parameter : `"param" : "parameter_name", "type" : "int"`
-* Function : ```
-"function" : "function_name", 
-"type" : "int", 
-"parameters" : [{"param" :"x1", "type" : "float"},{"param":"x2", "type":"string"}]
-"statement" : {"return" : {"int" : 3}}```
+* Function : 
+    "function" : "function_name", 
+    "type" : "int", 
+    "parameters" : [{"param" :"x1", "type" : "float"},{"param":"x2", "type":"string"}]
+    "statement" : {"return" : {"int" : 3}}
 * Full program : `[{"function" :"blub", ...}, {"function" : "main", ...}]`
